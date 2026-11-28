@@ -2,22 +2,3 @@ allowBuilds:
   better-sqlite3: true
   esbuild: true
   workerd: true
-permissions:
-  '@tanstack/devtools-vite':
-    skills: true
-  '@tanstack/match-sorter-utils':
-    skills: true
-  '@tanstack/react-router':
-    skills: [migrate-from-react-router, react-router, router-query]
-  '@tanstack/react-start':
-    skills: [migrate-from-nextjs, react-start]
-  '@tanstack/react-table':
-    skills: [getting-started, migrate-v8-to-v9, table-state]
-  dotenv:
-    skills: [dotenv]
-skills:
-  dirs:
-    - .agent/skills
-    - .agents/skills
-    - .gemini/skills
-    - .github/skills
